@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.5
+
+- Actualización de `commons-lang3` a `3.22.0`.
+- Actualización de `maven-compiler-plugin` a `3.16.0`.
+
 ## 2.0.4
 
 - Integración del análisis de SonarQube en el workflow de releases sin bloquear la publicación si el análisis falla.
